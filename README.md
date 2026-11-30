@@ -8,11 +8,12 @@ EspHub projects and firmware examples for **M5Stack Capsule** (`m5stack/capsule`
 |---|---|---|---|---|
 | `m5stack/capsule` | M5Stack Capsule | `esp32s3` | 8 MB (Quad) | `139` |
 
-## Projects
+## Projects (0)
+
+No native ESP-IDF projects yet. Arduino and UiFlow example ports are not carried in this repository; projects added here are native ESP-IDF apps that pull upstream code through FetchContent with minimal patches.
 
 | Slug | Name | Boards | EspHub Project ID |
 |---|---|---|---|
-| `buttons` | Capsule Buttons | `m5stack/capsule` | `1ae6223f-7fa2-4252-acfd-d2893744b079` |
 
 ## Local Validation & Build
 
