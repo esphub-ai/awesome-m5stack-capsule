@@ -2,6 +2,14 @@
 
 EspHub projects and firmware examples for **M5Stack Capsule** (`m5stack/capsule`).
 
+## On EspHub
+
+[EspHub](https://esphub.ai) gives coding agents such as Claude Code, Codex, and Cursor MCP tools to build, wirelessly OTA-flash, roll back, and remotely access ESP32 boards.
+
+- **Board pages:** [M5Stack Capsule](https://esphub.ai/boards/m5stack/capsule)
+- **Compare:** [Battery-powered ESP32 boards](https://esphub.ai/boards/best/esp32-battery)
+- **Browse:** [All M5Stack boards](https://esphub.ai/boards/m5stack) · [All ESP32 boards](https://esphub.ai/boards) · [All projects](https://esphub.ai/projects)
+
 ## Supported Boards
 
 | Board ID | Model | SoC | Flash | `m5_board_id` |
